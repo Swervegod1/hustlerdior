@@ -1,3 +1,5 @@
+![Hustler Dior — The Concrete Edit | Independent Streetwear](public/brand/chrome-lockup.webp)
+
 # HUSTLER DIOR — The Concrete Edit
 
 A dark editorial streetwear storefront for **hustlerdior.com**, built with Next.js, TypeScript, Tailwind, Framer Motion, React Three Fiber, Drei, Three.js, Lenis and Zustand.
