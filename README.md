@@ -1,10 +1,14 @@
-![Hustler Dior — The Concrete Edit | Independent Streetwear](public/brand/chrome-lockup.webp)
+![HUSTLER DIOR — THE CONCRETE EDIT  /  INDEPENDENT STREETWEAR](docs/media/portfolio-cover.svg)
 
-# HUSTLER DIOR — The Concrete Edit
+# Hustler Dior — The Concrete Edit
+
+An independent streetwear storefront engineered with Next.js and Printful. Explore the editorial catalog, interactive chrome pendant, product variants, and persistent shopping bag.
+
+[Visit Hustler Dior](https://hustlerdior.com) · [Deployment notes](docs/HOSTINGER.md)
 
 A dark editorial streetwear storefront for **hustlerdior.com**, built with Next.js, TypeScript, Tailwind, Framer Motion, React Three Fiber, Drei, Three.js, Lenis and Zustand.
 
-**Activation status (September 21, 2026):** this branch is the Hostinger Node zip storefront (not the older catalog-only GitHub scaffold). The live catalog paginates Printful until exhausted; the 100-piece snapshot is a fallback only when no Printful token is set. Stripe Checkout, shipping quotes, the webhook and Printful drafts after payment turn on when `STRIPE_SECRET_KEY` is present. Hostinger currently has Printful env vars and no Stripe keys — do not invent secrets. Redeploy as a Node 22 zip. See [Hostinger ZIP steps](docs/HOSTINGER.md).
+**Activation status (September 21, 2026):** this branch contains the Hostinger Node ZIP storefront. The live catalog paginates Printful until exhausted; the 100-piece snapshot is a fallback only when no Printful token is set. Stripe Checkout, shipping quotes, the webhook and Printful drafts after payment turn on when `STRIPE_SECRET_KEY` is present. Hostinger currently has Printful env vars and no Stripe keys — do not invent secrets. Redeploy as a Node 22 zip. See [Hostinger ZIP steps](docs/HOSTINGER.md).
 
 ## What is included
 
