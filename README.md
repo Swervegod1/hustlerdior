@@ -1,10 +1,10 @@
 ![HUSTLER DIOR — THE CONCRETE EDIT  /  INDEPENDENT STREETWEAR](docs/media/portfolio-cover.svg)
 
-# #ebbaa4
-
-Hustler Dior — The Concrete Edit
+# Hustler Dior — The Concrete Edit
 
 An independent streetwear storefront engineered with Next.js and Printful. Explore the editorial catalog, interactive chrome pendant, product variants, and persistent shopping bag.
+
+[Visit Hustler Dior](https://hustlerdior.com) · [Deployment notes](docs/HOSTINGER.md)
 
 A dark editorial streetwear storefront for **hustlerdior.com**, built with Next.js, TypeScript, Tailwind, Framer Motion, React Three Fiber, Drei, Three.js, Lenis and Zustand.
 
